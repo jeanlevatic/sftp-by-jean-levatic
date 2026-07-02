@@ -1,0 +1,74 @@
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Dépendances Node
+node_modules/
+.npm/
+.pnpm-store/
+
+# Build / sortie
+out/
+dist/
+build/
+build/Release/
+coverage/
+
+# Tests / debug
+_debug/
+.vscode-test/
+test/test.js
+
+# Documentation temporaire
+TODO.md
+INSTALL_DEBUG.md
+
+# Extensions VS Code packagées
+*.vsix
+sftp-*.vsix
+
+# Configuration VS Code
+.vscode/**
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Sécurité : fichiers SFTP / FTP avec identifiants
+.vscode/sftp.json
+.vscode/ftp.json
+**/sftp.json
+**/ftp.json
+**/*sftp*.json
+**/*ftp*.json
+
+# Environnements / secrets
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Yarn
+.yarn/*
+!.yarn/releases/
+!.yarn/plugins/
+!.yarn/sdks/
+!.yarn/versions/
+!.yarn/cache/
+
+# Bower
+bower_components/
+.bower-cache/
+.bower-registry/
+.bower-tmp/

@@ -1,0 +1,20 @@
+# Tout est ignoré par défaut
+*
+*/**
+
+# Fichiers indispensables au fonctionnement de l’extension
+!dist/extension.js
+!package.json
+!README.md
+!CHANGELOG.md
+!LICENSE
+!NOTICE.md
+!PATCH_JLEVATIC.md
+!resources/**/*
+!schema/**/*
+
+# Dépendances nécessaires à l’exécution
+!node_modules/**/*
+
+# Parasites système
+**/.DS_Store
